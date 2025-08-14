@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tailwind</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        a{
+            text-decoration: none;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        ul{
+            list-style: none;
+        }
+     </style>
+</head>
+<body>
+    <!-- NAVBAR SECTION START -->
+      <nav id="navbar">
+            <div class=" mx-auto max-w-[1320px]">
+                <div class="navbar-wrapper flex items-center bg-[#EEEDDE]">
+                    <div class="logo w-[20%]">
+                        <img src="images/logo.png" alt="logo">
+                    </div>
+                    <div class="menu-details w-[80%]  justify-items-end">
+                        <ul class=" ">
+                            <li class=" ">
+                                <a class="hover:text-[red]" href="">Home</a>
+                               <a class="hover:text-[red]" href=""> About</a>
+                                <a class="hover:text-[red]"  href="">Properties</a>
+                               <a class="hover:text-[red]" href=""> Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+         </nav>
+     <!-- NAVBAR SECTION END -->
+      <!-- BANNER SECTION START -->
+       <section id="banner ">
+        <div class="mx-auto max-w-[1320px]">
+            <div class="banner-wraper relative bg-[url('images/banner.jpg')] bg-cover bg-center bg-no-repeat min-h-screen before:absolute before:content[''] before:w-[100%] before:h-[100%] before:bg-black before:opacity-50"></div>
+        </div>
+       </section>
+       <!-- BANNER SECTION END -->
+</body>
+</html>
